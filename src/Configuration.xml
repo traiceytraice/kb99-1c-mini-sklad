@@ -259,6 +259,7 @@
 			<Catalog>Сотрудники</Catalog>
 			<Document>Поступление</Document>
 			<Document>Реализация</Document>
+			<Enum>ГруппаНоменклатуры</Enum>
 			<Report>ОборотыПоТоварам</Report>
 			<Report>ОстаткиПоТоварам</Report>
 			<AccumulationRegister>ОстаткиТоваров</AccumulationRegister>
