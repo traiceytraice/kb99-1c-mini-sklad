@@ -252,7 +252,15 @@
 			<Language>Русский</Language>
 			<Subsystem>Мини_Склад</Subsystem>
 			<CommonPicture>склад</CommonPicture>
+			<Role>Администратор</Role>
+			<Role>Директор</Role>
+			<Role>Продавец</Role>
+			<Role>Бухгалтер</Role>
 			<CommonModule>РаботаСДокументами</CommonModule>
+			<CommonModule>ГлобальныйПоискВДанных</CommonModule>
+			<CommonModule>РегламентныеПроцедуры</CommonModule>
+			<ScheduledJob>ОбновлениеИндекса</ScheduledJob>
+			<ScheduledJob>СлияниеИндексов</ScheduledJob>
 			<Catalog>Товары</Catalog>
 			<Catalog>Контрагенты</Catalog>
 			<Catalog>Склады</Catalog>
