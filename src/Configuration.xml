@@ -259,6 +259,7 @@
 			<CommonModule>РаботаСДокументами</CommonModule>
 			<CommonModule>ГлобальныйПоискВДанных</CommonModule>
 			<CommonModule>РегламентныеПроцедуры</CommonModule>
+			<HTTPService>ОбменДанными</HTTPService>
 			<ScheduledJob>ОбновлениеИндекса</ScheduledJob>
 			<ScheduledJob>СлияниеИндексов</ScheduledJob>
 			<Catalog>Товары</Catalog>
