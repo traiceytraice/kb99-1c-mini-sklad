@@ -256,6 +256,9 @@
 			<Role>Директор</Role>
 			<Role>Продавец</Role>
 			<Role>Бухгалтер</Role>
+			<Role>Гость</Role>
+			<Role>Кладовщик</Role>
+			<Role>Менеджер</Role>
 			<CommonModule>РаботаСДокументами</CommonModule>
 			<CommonModule>ГлобальныйПоискВДанных</CommonModule>
 			<CommonModule>РегламентныеПроцедуры</CommonModule>
