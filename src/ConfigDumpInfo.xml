@@ -27,8 +27,8 @@
 			<Metadata name="Catalog.Контрагенты.TabularSection.Информация_О_Контрагенте" id="de036750-40c1-4092-8866-528c5ef8bdba"/>
 			<Metadata name="Catalog.Контрагенты.TabularSection.Информация_О_Контрагенте.Attribute.КонтактноеЛицо" id="dfbc5e9d-ff1e-42f1-b39b-b45ff1f6db99"/>
 		</Metadata>
-		<Metadata name="Catalog.Склады" id="915b3536-5191-4d06-a378-608109371d49" configVersion="80017bbf3fdda54aafe921be99d6bc7300000000"/>
-		<Metadata name="Catalog.Склады.Predefined" id="915b3536-5191-4d06-a378-608109371d49.1c" configVersion="6980631875e4bf48ba1c19db8cb0254500000000"/>
+		<Metadata name="Catalog.Склады" id="915b3536-5191-4d06-a378-608109371d49" configVersion="e0f624d6e688924399a913747091cb2900000000"/>
+		<Metadata name="Catalog.Склады.Predefined" id="915b3536-5191-4d06-a378-608109371d49.1c" configVersion="57fa2c080edb21469c15d9c9659cbb9100000000"/>
 		<Metadata name="Catalog.Сотрудники" id="bf9f4a5f-e200-4c58-8cdb-ee949772c332" configVersion="e8011bdc3b6e68469d8aa36554ef13a500000000">
 			<Metadata name="Catalog.Сотрудники.Attribute.Должность" id="326f9243-9189-4cd5-a7f1-2b9cb94446e4"/>
 			<Metadata name="Catalog.Сотрудники.TabularSection.ИнформацияОСотруднике" id="4653b8df-2880-4cae-877c-12f25558bf83"/>
@@ -114,16 +114,16 @@
 		<Metadata name="Role.Администратор.Rights" id="5130b63e-477e-4dc7-a7f1-745a6d212713.0" configVersion="e88149fb61cfc84ab7f1231444c5b4cc00000000"/>
 		<Metadata name="Role.Бухгалтер" id="4ee4ee25-c829-4878-8b78-9d1614ea6b3a" configVersion="188ee43b2876b44bbe5586ce41d6c32400000000"/>
 		<Metadata name="Role.Бухгалтер.Rights" id="4ee4ee25-c829-4878-8b78-9d1614ea6b3a.0" configVersion="b16bffc8c59d2e4eb42c249708cbf3a600000000"/>
-		<Metadata name="Role.Гость" id="78f4a2c6-bb5c-423c-b375-0a31b975c1a3" configVersion="6562f786c8e6224bb6faf38680dd297300000000"/>
-		<Metadata name="Role.Гость.Rights" id="78f4a2c6-bb5c-423c-b375-0a31b975c1a3.0" configVersion="e8a43184f744024e90ff866dced2b10700000000"/>
+		<Metadata name="Role.Гость" id="78f4a2c6-bb5c-423c-b375-0a31b975c1a3" configVersion="ed54d32c9a8b9244baf0a3a51368bf5400000000"/>
+		<Metadata name="Role.Гость.Rights" id="78f4a2c6-bb5c-423c-b375-0a31b975c1a3.0" configVersion="1f179701b2b68243894dbabed5d6d2de00000000"/>
 		<Metadata name="Role.Директор" id="ffbc3ac8-a139-4e33-b62e-4c764a4eeab2" configVersion="f996c39dc3b9be49ad6a117347c7625b00000000"/>
 		<Metadata name="Role.Директор.Rights" id="ffbc3ac8-a139-4e33-b62e-4c764a4eeab2.0" configVersion="fabc592c9ae40a4d89ff25d75cde79d900000000"/>
 		<Metadata name="Role.Кладовщик" id="0a67bdfe-0f63-4ade-b244-36a7794e03af" configVersion="652a3982a9fd58468c4884f7e632189b00000000"/>
 		<Metadata name="Role.Кладовщик.Rights" id="0a67bdfe-0f63-4ade-b244-36a7794e03af.0" configVersion="1c99606841c42b4d90222e8abb4fe23900000000"/>
-		<Metadata name="Role.Менеджер" id="61e4fe18-6104-4566-a2c6-8985a29391c2" configVersion="445499cdddc0b94a80a9c4a1b9249e7c00000000"/>
-		<Metadata name="Role.Менеджер.Rights" id="61e4fe18-6104-4566-a2c6-8985a29391c2.0" configVersion="14594b9e21e9e042a07eeb2bcafec1d000000000"/>
-		<Metadata name="Role.Продавец" id="cd43fec9-7dc1-45a1-8bd2-9426d6ba5e34" configVersion="7c21456e11637441800392b3c861dc8400000000"/>
-		<Metadata name="Role.Продавец.Rights" id="cd43fec9-7dc1-45a1-8bd2-9426d6ba5e34.0" configVersion="f724a66c17cd57428ab57fd76c0755bc00000000"/>
+		<Metadata name="Role.Менеджер" id="61e4fe18-6104-4566-a2c6-8985a29391c2" configVersion="775d5dd2309d2f48acbf0509db141a9f00000000"/>
+		<Metadata name="Role.Менеджер.Rights" id="61e4fe18-6104-4566-a2c6-8985a29391c2.0" configVersion="dca68086e1314a4e8cbc201a364dc37c00000000"/>
+		<Metadata name="Role.Продавец" id="cd43fec9-7dc1-45a1-8bd2-9426d6ba5e34" configVersion="0ef9b088d544b44fbee09cdff8a8ad5100000000"/>
+		<Metadata name="Role.Продавец.Rights" id="cd43fec9-7dc1-45a1-8bd2-9426d6ba5e34.0" configVersion="1eb07ac3ee31eb4ea7d995721eb80be900000000"/>
 		<Metadata name="ScheduledJob.ОбновлениеИндекса" id="fed9f338-5ddb-4388-9c29-4f19ae7f803e" configVersion="bd60ebbfaebe5e4caeb85cf57adf95ed00000000"/>
 		<Metadata name="ScheduledJob.ОбновлениеИндекса.Schedule" id="fed9f338-5ddb-4388-9c29-4f19ae7f803e.0" configVersion="eda679c2c6b13e4eb710b6a986613b8000000000"/>
 		<Metadata name="ScheduledJob.СлияниеИндексов" id="059516e0-6c72-4fdb-a298-8c5c5849ed9c" configVersion="47811bd153e9ff4aa11d1e7da774d21000000000"/>

@@ -55,6 +55,9 @@
 		<right>
 			<name>Read</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>#ПоСкладу("Склад")</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
@@ -78,6 +81,9 @@
 		<right>
 			<name>Read</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>#ПоСкладу("Склад")</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Update</name>
@@ -522,6 +528,9 @@
 		<right>
 			<name>Read</name>
 			<value>true</value>
+			<restrictionByCondition>
+				<condition>#ПоСкладу("Склад")</condition>
+			</restrictionByCondition>
 		</right>
 		<right>
 			<name>Insert</name>
@@ -742,4 +751,8 @@
 			<value>true</value>
 		</right>
 	</object>
+	<restrictionTemplate>
+		<name>ПоСкладу</name>
+		<condition>ГДЕ #Параметр(1) = ЗНАЧЕНИЕ(Справочник.Склады.Основной)</condition>
+	</restrictionTemplate>
 </Rights>

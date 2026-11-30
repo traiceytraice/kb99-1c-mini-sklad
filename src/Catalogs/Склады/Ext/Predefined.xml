@@ -6,4 +6,10 @@
 		<Description>Основной</Description>
 		<IsFolder>false</IsFolder>
 	</Item>
+	<Item id="88b91efa-8345-4be1-80b0-03e396c237c6">
+		<Name>Технический</Name>
+		<Code>000000002</Code>
+		<Description>Технический</Description>
+		<IsFolder>false</IsFolder>
+	</Item>
 </PredefinedData>
