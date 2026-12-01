@@ -57,7 +57,7 @@
 		<Metadata name="CommonModule.РегламентныеПроцедуры.Module" id="164b67ce-f34b-43f6-af8d-6f44c5009765.0" configVersion="ae126aa5649af94a820627e16d797f7600000000"/>
 		<Metadata name="CommonPicture.склад" id="0610bd7a-b9b6-450a-8fd8-7fd3ef7efb1c" configVersion="d9018d5c93fd2b499c93ef1ac74289d400000000"/>
 		<Metadata name="CommonPicture.склад.Picture" id="0610bd7a-b9b6-450a-8fd8-7fd3ef7efb1c.0" configVersion="6c74c6c1167b09448a9893779636725400000000"/>
-		<Metadata name="Configuration.МиниСклад" id="0e05eda3-dbdc-4ca6-a187-58c8bd0b08ce" configVersion="7cca4575b020b0458926f1284ecf176800000000"/>
+		<Metadata name="Configuration.МиниСклад" id="0e05eda3-dbdc-4ca6-a187-58c8bd0b08ce" configVersion="b9e89e1b8057b8408e78d8b9452450e300000000"/>
 		<Metadata name="Configuration.МиниСклад.ManagedApplicationModule" id="6b2cddd9-c991-471f-a497-59dcd02fcb17.6" configVersion="8012381ad21bd1409e22e4b0f82ff19c00000000"/>
 		<Metadata name="Document.Поступление" id="d44dc670-df57-4e27-80bf-591ecfa82da1" configVersion="8e728ff60e63ec4e9dc4b2b478041c3900000000">
 			<Metadata name="Document.Поступление.Attribute.Поставщик" id="19736947-0b04-4f01-8b8a-0a3de1f0cd64"/>
@@ -118,8 +118,8 @@
 		<Metadata name="Role.Гость.Rights" id="78f4a2c6-bb5c-423c-b375-0a31b975c1a3.0" configVersion="1f179701b2b68243894dbabed5d6d2de00000000"/>
 		<Metadata name="Role.Директор" id="ffbc3ac8-a139-4e33-b62e-4c764a4eeab2" configVersion="f996c39dc3b9be49ad6a117347c7625b00000000"/>
 		<Metadata name="Role.Директор.Rights" id="ffbc3ac8-a139-4e33-b62e-4c764a4eeab2.0" configVersion="fabc592c9ae40a4d89ff25d75cde79d900000000"/>
-		<Metadata name="Role.Кладовщик" id="0a67bdfe-0f63-4ade-b244-36a7794e03af" configVersion="652a3982a9fd58468c4884f7e632189b00000000"/>
-		<Metadata name="Role.Кладовщик.Rights" id="0a67bdfe-0f63-4ade-b244-36a7794e03af.0" configVersion="1c99606841c42b4d90222e8abb4fe23900000000"/>
+		<Metadata name="Role.Кладовщик" id="748bbe49-0ba4-49c4-ae18-dc0a684dca69" configVersion="291ab974b8fae342b919c1a8b377344a00000000"/>
+		<Metadata name="Role.Кладовщик.Rights" id="748bbe49-0ba4-49c4-ae18-dc0a684dca69.0" configVersion="aeca1ba73ebb8c4ca3ed6403ae86830d00000000"/>
 		<Metadata name="Role.Менеджер" id="61e4fe18-6104-4566-a2c6-8985a29391c2" configVersion="775d5dd2309d2f48acbf0509db141a9f00000000"/>
 		<Metadata name="Role.Менеджер.Rights" id="61e4fe18-6104-4566-a2c6-8985a29391c2.0" configVersion="dca68086e1314a4e8cbc201a364dc37c00000000"/>
 		<Metadata name="Role.Продавец" id="cd43fec9-7dc1-45a1-8bd2-9426d6ba5e34" configVersion="0ef9b088d544b44fbee09cdff8a8ad5100000000"/>

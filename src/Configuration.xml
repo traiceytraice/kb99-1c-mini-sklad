@@ -257,8 +257,8 @@
 			<Role>Продавец</Role>
 			<Role>Бухгалтер</Role>
 			<Role>Гость</Role>
-			<Role>Кладовщик</Role>
 			<Role>Менеджер</Role>
+			<Role>Кладовщик</Role>
 			<CommonModule>РаботаСДокументами</CommonModule>
 			<CommonModule>ГлобальныйПоискВДанных</CommonModule>
 			<CommonModule>РегламентныеПроцедуры</CommonModule>
